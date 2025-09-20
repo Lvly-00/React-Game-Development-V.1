@@ -1,10 +1,10 @@
-import initKaplay from "./store";
+import initKaplay from "./kaplayCtx";
 
 export default function initGame() {
   const k = initKaplay();
 
-  k.loadSprite("background", "./background.png");
-  k.loadSprite("characters", "./characters.png", {
+  k.loadSprite("background", "/src/assets/background.png");
+  k.loadSprite("characters", "/src/assets/characters.png", {
     sliceY: 2,
     sliceX: 8,
     anims: {
@@ -23,6 +23,4 @@ export default function initGame() {
     },
   });
   k.add([k.sprite("background"), k.pos(0, -70), k.scale(8)]);
-
-  return <></>;
 }
