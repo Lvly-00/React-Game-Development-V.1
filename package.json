@@ -10,6 +10,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "jotai": "^2.10.1",
+    "kaplay": "^4000.0.0-alpha.10",
     "react": "^19.1.1",
     "react-dom": "^19.1.1"
   },
